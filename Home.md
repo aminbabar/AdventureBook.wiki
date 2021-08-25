@@ -1,6 +1,5 @@
 Welcome to the AlgoBook wiki!
 
-https://github.com/aminbabar/AlgoBook/wiki/_new
 # Design Document for AlgoBook
 
 [MVP List](https://github.com/aminbabar/AlgoBook/wiki/MVP-List) <br />
