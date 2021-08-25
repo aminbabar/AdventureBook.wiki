@@ -7,16 +7,35 @@ message other users, and post photos.
 ### 1. Host the site on Heroku (0.5 day)
 
 ### 2. User Authentication (2 days)
+- Users should be able to sign in, sign out and sign up
+- Users should only be able to edit, create or delete their data when signed in
+- Invalid username or password should return appropriate errors
 
-### 3. Posts  (2 days)
-
-### 3. Comments (2 days)
-
-### 4. Likes (2 days)
-
+### 3. Posts and Phots (2 days)
+- Logged in users can: 
+    - post to their timeline
+    - upload and post a photo
+    - post to other peoples timeline
+    
+### 4. Comments and Likes(2 days)
+- Logged in users can:
+    - comment on their owns posts
+    - comment on someone else's posts
+    - like posts
+    - like comments
+    - Users are able to see who like a particular post
+    
 ### 5. Friends (2 days)
+- Logged in users can:
+    - send friends requests
+    - accept friend requests
+    - delete friends from their friend list
 
 ### 6. Search (2 days)
+- Users can search for users on the platform by their name
+- Search bar has an autocomplete feature that shows up relevant searches
+- Users are able to select the result, and land on the relevant page
+
 
 ### 7. Production README (0.5 day)
 
