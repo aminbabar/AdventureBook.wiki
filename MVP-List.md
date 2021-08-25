@@ -10,6 +10,7 @@ message other users, and post photos.
 - Users should be able to sign in, sign out and sign up
 - Users should only be able to edit, create or delete their data when signed in
 - Invalid username or password should return appropriate errors
+- Users can login using a demo user eliminating the need to sign in
 
 ### 3. Posts and Photos (2 days)
 - Logged in users can: 
@@ -17,7 +18,7 @@ message other users, and post photos.
     - upload and post a photo
     - post to other friends timeline
     
-### 4. Comments and Likes(2 days)
+### 4. Comments and Likes (2 days)
 - Logged in users can:
     - comment on their own posts
     - comment on someone else's posts
