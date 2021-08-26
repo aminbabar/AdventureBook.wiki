@@ -41,7 +41,9 @@
 | `user_id`    | integer   | indexed               |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
-(can i just have one table for comment and body likes?)
+
+
+- (can i just have one table for comment and body likes?)
 
 
 ## `friends`
