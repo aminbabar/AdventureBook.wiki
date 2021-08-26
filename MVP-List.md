@@ -24,7 +24,7 @@ message other users, and post photos.
     - comment on someone else's posts
     - like posts
     - like comments
-    - Users are able to see who like a particular post
+    - Users are able to see who likes a particular post
     
 ### 5. Friends (2 days)
 - Logged in users can:
