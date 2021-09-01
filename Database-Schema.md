@@ -56,8 +56,6 @@
 - `post_id` is foreign key for `posts` table
 - `user_id` is foreign key for `users` table
 
-- (can i just have one table for comment and body likes?)
-
 
 ## `friends`
 | column     | data type | details               |
