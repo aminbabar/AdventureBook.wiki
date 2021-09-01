@@ -27,7 +27,7 @@
 
 ### `likes`
 `POST /api/likes` - like a post  
-`DELETE /api/likes/:id` - rmeove like from a post  
+`DELETE /api/likes/:id` - remove like from a post  
 
 
 ### `comments`
@@ -41,7 +41,7 @@
 `DELETE /api/friends/:id` - delete the user as a friend from the friends list
 
 
-### `friends_requests`
+### `friend_requests`
 `GET /api/posts` - get a list of all the friend requests
 `POST /api/friend_requests` - create a friend request  
 `DELETE /api/friend_requests/:id` - delete a friend request  
